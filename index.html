@@ -139,11 +139,11 @@ footer a{color:#9fb0bf}
 
 <!-- ================= PHOTO BAND ================= -->
 <figure class="band-photo">
-  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Lake%20Pukaki%2C%20Canterbury%2C%20New%20Zealand.jpg?width=3000" alt="Lake Pukaki with Aoraki on the horizon" loading="lazy" onerror="this.parentNode.style.display='none'">
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Lake%20Pukaki%2C%20Canterbury%2C%20New%20Zealand.jpg?width=3840" alt="Lake Pukaki with Aoraki on the horizon" loading="lazy" onerror="this.parentNode.style.display='none'">
   <figcaption><span class="eyebrow">The road in</span><b>Lake Pukaki</b>Glacier-blue water leads your eye straight up the valley to Aoraki.</figcaption>
 </figure>
 <style>
-.band-photo{position:relative;height:88vh;min-height:420px;margin:0;overflow:hidden}
+.band-photo{position:relative;height:62vh;min-height:380px;margin:0;overflow:hidden}
 .band-photo img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover;will-change:transform}
 .band-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(5,7,12,.8),transparent 45%),linear-gradient(#0a1220,transparent 18%)}
 .band-photo figcaption{position:absolute;left:7vw;bottom:9vh;z-index:2;max-width:520px;color:#d8e2ea;line-height:1.6}
@@ -197,25 +197,25 @@ footer a{color:#9fb0bf}
    ========================================================= */
 const SCENES=[
  {k:"Aotearoa · New Zealand",ti:"Aoraki",p:"The Cloud Piercer. One summit rises above everything else in the Southern Alps.",
-  img:"Aoraki - Mt Cook, Aoraki - Mount Cook National Park, New Zealand.jpg",w:3200,x:[38,62],y:45,s:[1.18,1.02],
+  img:"Aoraki - Mt Cook, Aoraki - Mount Cook National Park, New Zealand.jpg",w:2560,x:[38,62],y:45,s:[1.18,1.02],
   tod:[.03,.12],zoom:[1,1.06],pan:[0,0],cloud:1,stars:1,floor:1,lake:0},
  {k:"3,724 metres",ti:"The roof of the<br><em>Southern Alps</em>",p:"New Zealand's highest peak — and the most sacred ancestor of Ngāi Tahu.",
-  img:"Mt Cook LC0247.jpg",w:2000,x:[50,50],y:28,s:[1.0,1.22],
+  img:"Mt Cook LC0247.jpg",w:2560,x:[50,50],y:28,s:[1.0,1.22],
   tod:[.24,.31],zoom:[1.18,1.32],pan:[0,0],cloud:.55,stars:0,floor:1,lake:0},
  {k:"Hooker Valley Track",ti:"Swing bridges<br>to the <em>ice</em>",p:"New Zealand's favourite day walk follows a glacial river straight toward the mountain.",
-  img:"Hooker Valley Pano MC edit1.jpg",w:3745,x:[0,100],y:50,s:[1.06,1.06],
+  img:"Hooker Valley Pano MC edit1.jpg",w:2560,x:[0,100],y:50,s:[1.06,1.06],
   tod:[.42,.48],zoom:[1.02,1.1],pan:[-.03,.02],cloud:0,stars:0,floor:1,lake:0,bridge:1,river:1},
  {k:"Hooker Lake",ti:"Icebergs at the foot<br>of the <em>mountain</em>",p:"The track ends on the shore of a glacial lake, bergs drifting off the Hooker Glacier.",
-  img:"At Hooker Lake.jpg",w:3200,x:[45,55],y:50,s:[1.02,1.16],
+  img:"At Hooker Lake.jpg",w:2560,x:[45,55],y:50,s:[1.02,1.16],
   tod:[.5,.55],zoom:[1.06,1.16],pan:[.02,0],cloud:0,stars:0,floor:0,lake:1,bergs:1},
  {k:"Tasman Valley",ti:"New Zealand's<br><em>longest glacier</em>",p:"The Tasman Glacier grinds down a vast valley and calves into a milky lake.",
-  img:"Tasman Lake panorama (03-05-06-07).jpg",w:4000,x:[100,0],y:50,s:[1.04,1.04],
+  img:"Tasman Lake panorama (03-05-06-07).jpg",w:3840,x:[100,0],y:50,s:[1.04,1.04],
   tod:[.56,.62],zoom:[1,1.07],pan:[.04,-.02],cloud:.15,stars:0,floor:0,lake:1,glacier:1,bergs:.6,milky:1},
  {k:"Kea Point",ti:"An hour from the<br><em>village</em>",p:"A gentle track through tussock to a lookout on the Mueller Glacier moraine.",
-  img:"Aoraki - Mount Cook and Mount Hicks.jpg",w:3456,x:[50,50],y:40,s:[1.14,1.0],
+  img:"Aoraki - Mount Cook and Mount Hicks.jpg",w:2560,x:[50,50],y:40,s:[1.14,1.0],
   tod:[.66,.71],zoom:[1.04,1.12],pan:[-.02,0],cloud:0,stars:0,floor:1,lake:0,tarn:1},
  {k:"Mueller Hut",ti:"A red hut on the<br><em>edge of the sky</em>",p:"A thousand-metre climb to the Sealy Range, where first light sets the wall of ice on fire.",
-  img:"Mueller Hut with Mt Sefton and Aoraki (Mt Cook) during the sunrise.jpg",w:5000,x:[0,100],y:50,s:[1.0,1.0],
+  img:"Mueller Hut with Mt Sefton and Aoraki (Mt Cook) during the sunrise.jpg",w:3840,x:[0,100],y:50,s:[1.0,1.0],
   tod:[.74,.8],zoom:[1.1,1.2],pan:[.03,0],cloud:.2,stars:0,floor:1,lake:0,hut:1},
  {k:"Dark Sky Reserve",ti:"And then,<br>the <em>stars</em>",p:"Night falls on one of the clearest skies on Earth. The Milky Way rises over Aoraki.",
   tod:[.86,.99],zoom:[1.05,1],pan:[0,0],cloud:0,stars:1,mw:1,floor:1,lake:0},
@@ -541,7 +541,7 @@ WALKS.forEach(w=>{
  const d=pts.map((p,i)=>(i?'L':'M')+p[0].toFixed(1)+' '+p[1].toFixed(1)).join(' ');
  const el=document.createElement('article');el.className='walk';
  el.innerHTML=`<div><div class="num">${w.n}</div><h3>${w.name}</h3><p>${w.p}</p><div class="tags">${w.tags.map(t=>`<span class="${t[1]||''}">${t[0]}</span>`).join('')}</div></div>
- <div class="profile"><img src="${FP(w.img,1800)}" alt="${w.alt}" loading="lazy" onerror="this.remove()"><span class="lbl">Elevation profile</span><span class="gain">${w.gain}</span>
+ <div class="profile"><img src="${FP(w.img,1280)}" alt="${w.alt}" loading="lazy" onerror="this.remove()"><span class="lbl">Elevation profile</span><span class="gain">${w.gain}</span>
  <svg viewBox="0 0 600 300" preserveAspectRatio="none"><defs><linearGradient id="g${w.n}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb38a" stop-opacity=".45"/><stop offset="1" stop-color="#ffb38a" stop-opacity="0"/></linearGradient></defs>
  <path class="area" d="${d} L580 300 L20 300 Z" fill="url(#g${w.n})"/>
  <path class="line" d="${d}" fill="none" stroke="#ffd2b0" stroke-width="2.5" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
